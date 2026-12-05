@@ -1,7 +1,6 @@
 ### Hi, I'm Dikshant 👋
 
-I'm a **Data Science undergraduate** at JD College of Engineering and Management, Nagpur, working on
-software engineering, AI integration, full-stack development and databases.
+Working on full-stack development, AI integration and databases.
 
 I like software that does real work on ordinary hardware: local-first, open source where I can, and
 explicit about what it cannot do yet.
@@ -21,8 +20,8 @@ scene plan → narration → visuals → subtitles → music → FFmpeg render �
 - **Honest about limits:** Blender 3D renders, Piper narration and YouTube upload are implemented and
   labelled with their true status rather than presented as finished.
 
-The repository is being populated from the development workspace: the overview, licence and a labelled
-design preview are up now, and the source, schema, API reference and real screenshots follow.
+The repository is being populated: the overview, licence and a labelled design preview are up now, and
+the source, schema, API reference and real screenshots follow.
 
 ## What I work with
 
@@ -40,8 +39,8 @@ Technical writing — architecture, audit and test documentation
 
 **Exploring next** — `PostgreSQL` · `Docker` · `Solidity` · `Node.js`
 
-I'm a student: none of the above is a claim of professional experience, and "familiar" means I have
-used it, not that I have mastered it.
+None of the above is a claim of professional experience, and "familiar" means I have used it, not that
+I have mastered it.
 
 ## How I work
 
