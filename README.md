@@ -1,7 +1,7 @@
 ### Hi, I'm Dikshant 👋
 
-I'm a **Data Science undergraduate** at JD College of Engineering and Management, Nagpur, working on
-software engineering, AI integration, full-stack development and databases.
+Working on
+full-stack development and databases.
 
 I like software that does real work on ordinary hardware: local-first, open source where I can, and
 explicit about what it cannot do yet.
