@@ -1,7 +1,7 @@
 ### Hi, I'm Dikshant 👋
 
-Working on
-full-stack development and databases.
+I'm a **Data Science undergraduate** at JD College of Engineering and Management, Nagpur, working on
+software engineering, AI integration, full-stack development and databases.
 
 I like software that does real work on ordinary hardware: local-first, open source where I can, and
 explicit about what it cannot do yet.
@@ -10,9 +10,9 @@ explicit about what it cannot do yet.
 
 ## What I'm building
 
-**DocuFlow AI** — an end-to-end documentary production studio. Give it a topic and it runs the whole
-line: research → fact gathering → script → scene plan → narration → visuals → subtitles → music →
-FFmpeg render → thumbnail → SEO.
+**[DocuFlow AI](https://github.com/dikshantbadole0408/docuflow-ai)** — an end-to-end documentary
+production studio. Give it a topic and it runs the whole line: research → fact gathering → script →
+scene plan → narration → visuals → subtitles → music → FFmpeg render → thumbnail → SEO.
 
 - **Stack:** Python, FastAPI, Pydantic, SQLite (WAL), React 18, TypeScript, Vite, Tailwind, FFmpeg.
 - **Verified, not asserted:** a 100-test backend suite, and real films produced end to end
@@ -21,8 +21,8 @@ FFmpeg render → thumbnail → SEO.
 - **Honest about limits:** Blender 3D renders, Piper narration and YouTube upload are implemented and
   labelled with their true status rather than presented as finished.
 
-The source and documentation are being published here; when the repository is up I will link it from
-this profile.
+The repository is being populated from the development workspace: the overview, licence and a labelled
+design preview are up now, and the source, schema, API reference and real screenshots follow.
 
 ## What I work with
 
